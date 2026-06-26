@@ -4,7 +4,7 @@ public class Task2
     {
         for(int c = 30; c >= 0; c--)
         {
-            System.out.print(c);
+            System.out.print(c + " ");
         }
         System.out.println("\n");
     }

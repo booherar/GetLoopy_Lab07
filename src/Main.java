@@ -5,7 +5,7 @@ public class Main
     {
         for(int c = 0; c < 31; c++)
         {
-            System.out.print(c);
+            System.out.print(c + " ");
         }
         System.out.println("\n");
     }
